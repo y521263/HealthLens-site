@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HealthLens — Privacy Policy / 隐私政策</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --card: #131924;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f3f6fb;
+      --muted: #9aa5b5;
+      --accent: #0a84ff;
+      --mint: #30d158;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      background: rgba(48, 209, 88, 0.14);
+      color: var(--mint);
+      border: 1px solid rgba(48, 209, 88, 0.25);
+    }
+    .nav {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 24px;
+      font-size: 0.9rem;
+    }
+    .nav a {
+      color: var(--accent);
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: rgba(10, 132, 255, 0.12);
+    }
+    .nav a:hover {
+      background: rgba(10, 132, 255, 0.2);
+    }
+    section.card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.25rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    h3 {
+      font-size: 1rem;
+      margin: 20px 0 8px;
+      color: #ffffff;
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    strong {
+      color: var(--text);
+    }
+    a {
+      color: var(--accent);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 32px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>HealthLens Privacy Policy</h1>
+        <p style="margin: 6px 0 0;">Effective Date / 生效日期：2026-12-09</p>
+      </div>
+      <span class="badge">100% On-Device · Local-First</span>
+    </header>
+
+    <nav class="nav">
+      <a href="#zh">中文版</a>
+      <a href="#en">English</a>
+      <a href="./support.html">Support / 技术支持</a>
+    </nav>
+
+    <section id="zh" class="card">
+      <h2>隐私政策（中文）</h2>
+      <p>HealthLens 严格遵循 <strong>Local-First（纯端侧本地优先）</strong> 隐私架构。您的所有健康与生理数据仅在您的 iPhone 本地读取与计算，我们不设后端服务器，也绝不收集、上传、出售或共享您的任何个人健康信息。</p>
+
+      <h3>1. 我们读取哪些数据</h3>
+      <p>经您明确授权后，HealthLens 通过 Apple HealthKit 以<strong>只读（Read-Only）</strong>方式读取以下与训练恢复相关的生理数据：</p>
+      <ul>
+        <li>静息心率（Resting Heart Rate）、心率（Heart Rate）与心率变异性（HRV）</li>
+        <li>睡眠分析（Sleep Analysis）与手腕温度变化（如设备支持）</li>
+        <li>体能训练记录（Workouts）与步数（Steps）</li>
+      </ul>
+      <p>HealthLens 不请求任何 HealthKit 写入权限，也不读取临床病历记录。</p>
+
+      <h3>2. 数据如何处理与存储</h3>
+      <ul>
+        <li><strong>纯本地计算</strong>：28 天基线、急慢性负荷比（ACWR）、睡眠分析与练后归因全部在您的设备本地完成，<strong>绝不会上传至任何远程服务器</strong>。</li>
+        <li><strong>无账户与无第三方追踪</strong>：应用无需注册登录，未集成任何第三方统计、广告或追踪 SDK。</li>
+        <li><strong>本地缓存管理</strong>：为提升启动速度，部分聚合指标会缓存在应用本地沙盒中。您可随时在应用内“设置”中清除缓存，或通过卸载应用彻底删除所有本地数据。</li>
+      </ul>
+
+      <h3>3. 订阅与内购</h3>
+      <p>应用内购买与订阅交易完全由 Apple App Store（StoreKit）处理，我们无法获取您的银行卡或 Apple ID 付款信息。</p>
+
+      <h3>4. 非医疗免责声明</h3>
+      <p>HealthLens 提供的恢复评分、负荷趋势与训练参考建议仅用于一般健身与自我观察目的，<strong>不构成医疗诊断、治疗建议或临床依据</strong>。如感身体不适，请及时咨询专业医生。</p>
+
+      <h3>5. 联系我们</h3>
+      <p>如对本隐私政策有任何疑问，请通过邮件联系：<a href="mailto:1149446671@qq.com">1149446671@qq.com</a></p>
+    </section>
+
+    <section id="en" class="card">
+      <h2>Privacy Policy (English)</h2>
+      <p>HealthLens is built on a strict <strong>Local-First (on-device)</strong> architecture. All physiological computations happen exclusively on your iPhone. We do not operate backend servers and never collect, upload, sell, or share your personal health data.</p>
+
+      <h3>1. Data We Access</h3>
+      <p>With your explicit permission, HealthLens reads the following fitness and recovery metrics from Apple HealthKit in <strong>read-only</strong> mode:</p>
+      <ul>
+        <li>Heart Rate, Resting Heart Rate, and Heart Rate Variability (HRV)</li>
+        <li>Sleep Analysis and Wrist Temperature (when supported by your device)</li>
+        <li>Workouts and Step Count</li>
+      </ul>
+      <p>HealthLens does not request HealthKit write access and does not access clinical health records.</p>
+
+      <h3>2. On-Device Processing &amp; Storage</h3>
+      <ul>
+        <li><strong>100% Local Computation</strong>: Baselines, Acute-to-Chronic Workload Ratio (ACWR), sleep breakdowns, and post-workout insights are calculated strictly on-device and are <strong>never transmitted off your device</strong>.</li>
+        <li><strong>No Accounts or Third-Party Tracking</strong>: HealthLens requires no sign-up and contains zero third-party analytics, advertising, or tracking SDKs.</li>
+        <li><strong>Local Cache</strong>: Aggregated efficiency metrics are cached locally in the app sandbox for performance. You can clear this cache anytime in Settings or delete the app to remove all local data.</li>
+      </ul>
+
+      <h3>3. In-App Purchases</h3>
+      <p>All subscriptions and purchases are processed directly by Apple via the App Store (StoreKit). We never have access to your payment or billing details.</p>
+
+      <h3>4. Non-Medical Disclaimer</h3>
+      <p>HealthLens provides physiological observations and training readiness guidance for informational and fitness purposes only. It is not a medical device and does not provide medical diagnosis, treatment, or clinical advice.</p>
+
+      <h3>5. Contact</h3>
+      <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:1149446671@qq.com">1149446671@qq.com</a>.</p>
+    </section>
+
+    <footer>
+      &copy; 2026 HealthLens. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
